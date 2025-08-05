@@ -1,0 +1,174 @@
+.navbar{
+
+
+    height: 100px;
+    background-color: #e39a7b;
+   display: flex;
+   justify-content: space-evenly;
+
+ 
+
+
+}
+.menu{
+    font-size: 32px;
+    padding-top: 32px;
+}
+.menu i{
+    font-size: 30px;
+}
+.home{
+
+    height: 32px;
+    padding-top: 20px;
+}
+.home p{
+    font-size:20px ;
+}
+.about-us{
+    height: 30px;
+    padding-top: 27px;
+
+}
+.about-us p{
+    font-size: 15px;
+    font-weight: 700;
+}
+.contact-us{
+    height: 30px;
+    padding-top:27px ;
+}
+.contact-us p{
+
+    font-size:15px ;
+    font-weight: 700;
+}
+.tour{
+    color: #2c2c2c;
+    font-weight: 800;
+    font-size: 55px;
+  font-family: 'Pacifico', cursive;
+  justify-content: center;
+  display: flex;
+  
+
+
+
+
+}
+.logo{
+
+
+}
+.logo img{
+        height: 90px;
+        padding-top: 4px;
+        padding-left: 5px;
+}
+.full-box{
+
+    background-color: #ffd3ac;
+    height: 200vh;
+}
+.navbar2{
+
+    height: 40px;
+    background-color: #ffb5ab;
+}
+.sweet-logo img{
+
+    height: 100px;
+    display: flex;
+    justify-content: flex-start;
+    
+    
+    
+} 
+.sweet-logo1 img{
+
+height: 100px;
+    display: flex;
+    justify-content: flex-end;
+    
+    
+} 
+.container{
+    display: flex;
+justify-content: space-evenly;
+flex-wrap: wrap;
+margin-top: 50px;
+
+
+
+
+}
+.sweet-div{
+height: 420px;
+width: 23%;
+background-color:  #ffb5abd3;
+padding: 20px 15px 0px;
+margin-top:15px;
+margin-bottom: 25px;
+
+
+
+    
+}
+.box-img{
+   background-size: cover;
+    height: 300px;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+  
+
+
+}
+.box-content{
+
+
+  margin-left: 1rem;
+    margin-right: 1rem;
+}
+.box-content p{
+
+    color: black;
+    font-weight: 600;
+    font-size: 18px;
+}
+footer {
+  background-color: #e39a7b;
+  padding: 20px 0;
+  margin-top: 50px;
+  color: #2c2c2c;
+}
+
+.foot-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.pages {
+  display: flex;
+  gap: 15px; /* spacing between links */
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.pages a {
+  text-decoration: none;
+  color: #2c2c2c;
+  font-size: 14px;
+}
+
+.pages a:hover {
+  text-decoration: underline;
+}
+
+.copyright {
+  font-size: 13px;
+  text-align: center;
+}
